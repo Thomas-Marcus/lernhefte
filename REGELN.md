@@ -36,6 +36,7 @@ Erst wenn alle drei durchkommen, erscheint das Heft.
 - Jede Lernseite endet mit Fragen, die man mit dem bis dahin Gelesenen lösen kann.
 - Vertiefung steht in Kästen „Für Neugierige“ und darf übersprungen werden.
 - Lösungen stehen nur im Lösungsheft. Das Lösungsheft gehört immer dazu.
+- Das Lösungsheft zeigt jeden Rechenschritt und nennt kurz die Frage. So können auch Eltern damit helfen.
 
 ## Reihe und Deckblatt
 
