@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Bitte so zitieren:"
 type: dataset
 title: "Leipzig, Leibniz und die Milliarden Transistoren. Wie aus 0 und 1 Computer und künstliche Intelligenz entstehen"
-version: "V15"
-date-released: "2026-12-29"
+version: "V16"
+date-released: "2026-12-30"
 authors:
   - family-names: "Köhler"
     given-names: "Thomas Marcus"
