@@ -30,13 +30,24 @@ Erst wenn alle drei durchkommen, erscheint das Heft.
 
 ## Aufbau
 
-- Reihenfolge: Deckblatt, „Zu diesem Heft“, zwei Grundlagenseiten, Lernseiten, Quellen, Wissenstest, „Zum Weiterdenken“, Rückseite.
+- Reihenfolge: Deckblatt, „Zu diesem Heft“, ein bis zwei Grundlagenseiten, Lernseiten, Quellen, Wissenstest, bei Bedarf eine Seite „Für Profis“, „Zum Weiterdenken“, Rückseite.
 - Die Seitenzahl ist durch 4 teilbar, damit sich das Heft als Broschüre drucken lässt.
 - Eine Seite, ein Gedanke. Jede Seite baut auf der vorigen auf.
 - Jede Lernseite endet mit Fragen, die man mit dem bis dahin Gelesenen lösen kann.
-- Vertiefung steht in Kästen „Für Neugierige“ und darf übersprungen werden.
+- Vertiefung steht in Kästen „Für Neugierige“ oder auf der Seite „Für Profis“ und darf übersprungen werden.
 - Lösungen stehen nur im Lösungsheft. Das Lösungsheft gehört immer dazu.
 - Das Lösungsheft zeigt jeden Rechenschritt und nennt kurz die Frage. So können auch Eltern damit helfen.
+
+## Niveau und Freude
+
+Das Heft soll Jugendliche ab 14 für Technik, Wissenschaft, Computer und Mathematik gewinnen, nicht nur die, die schon alles wissen.
+
+- Jede Lernseite beginnt mit einem Bild aus dem Alltag. Das Fachwort kommt zuletzt.
+- Jede Lernseite hat eine kleine Knobelaufgabe.
+- Die Schwierigkeit steigt gleichmäßig. Keine Seite macht einen Sprung.
+- Gerechnet wird mit kleinen, runden Zahlen.
+- Wer über Farben schreibt, zeigt die Farben.
+- Ist eine Seite zu schwer, wird sie neu gedacht. Mehr Text macht sie nicht leichter.
 
 ## Reihe und Deckblatt
 
