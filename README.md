@@ -2,6 +2,8 @@
 
 Lernhefte für Neugierige ab Jahrgangsstufe 9: verständlich erklärt und mit Quellen belegt.
 
+**Niemand steigt wegen einer Lücke aus:** Jedes Heft erklärt vorne alles, was man an Vorwissen braucht. So arbeiten wir: [Regeln für die Lernhefte](REGELN.md)
+
 ## Heft 1: Leipzig, Leibniz und die Milliarden Transistoren
 
 Wie aus 0 und 1 Computer und künstliche Intelligenz entstehen. In 18 Kapiteln von Leibniz über den Transistor, Logikgatter und Addierer bis zum KI-Chip, mit Fragen auf jeder Lernseite und einem Wissenstest.
