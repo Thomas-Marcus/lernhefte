@@ -22,7 +22,7 @@ Wie künstliche Intelligenz lernt, mit Stift und Papier nachgerechnet: ein Neuro
 
 ## Bestellen
 
-Jedes Heft hat 24 Seiten (A4) und kostet 7,90 €, das Lösungsheft mit 8 Seiten ist dabei. Es gibt beide Hefte auf Deutsch, Englisch und Ukrainisch. **Für ukrainische Schulen sind sie kostenfrei.**
+Jedes Heft hat 24 Seiten (A4) und kostet als Einzelheft 7,90 €, als Lehrerlizenz für die eigenen Klassen 24,90 € und als Schullizenz 99 €. Das Lösungsheft mit 8 Seiten ist dabei. Es gibt beide Hefte auf Deutsch, Englisch und Ukrainisch. **Für ukrainische Schulen sind sie kostenfrei.**
 
 Bestellung: [thepatternmind.de/lernhefte.html](https://thepatternmind.de/lernhefte.html) · Fragen: info@thepatternmind.de
 
