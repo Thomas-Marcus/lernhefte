@@ -8,8 +8,8 @@ Wie aus 0 und 1 Computer und künstliche Intelligenz entstehen. In 18 Kapiteln v
 
 ![Deckblatt](heft-01-leibniz-transistoren/vorschau/deckblatt_de.png)
 
-**[Leseprobe ansehen (PDF, 6 Seiten)](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V15_Leseprobe_DE.pdf)**
+**[Leseprobe ansehen (PDF, 7 Seiten)](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V15_Leseprobe_DE.pdf)**
 
-**Das vollständige Heft** (A4, 20 Seiten, Ausgabe V15) kostet 7,90 €, das Lösungsheft ist dabei. **Für ukrainische Schulen ist es kostenfrei**, auf Deutsch und auf Ukrainisch. Bestellung und Anfragen: info@thepatternmind.de
+**Das vollständige Heft** (A4, 22 Seiten, Ausgabe V15) kostet 7,90 €, das Lösungsheft ist dabei. **Für ukrainische Schulen ist es kostenfrei**, auf Deutsch und auf Ukrainisch. Bestellung und Anfragen: info@thepatternmind.de
 
 © 2026 Thomas Marcus Köhler · THE PATTERN MIND · [thepatternmind.de](https://thepatternmind.de/)
