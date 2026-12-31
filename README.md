@@ -10,7 +10,7 @@ Wie aus 0 und 1 Computer werden. In 18 Kapiteln von Leibniz über den Transistor
 
 ![Deckblatt Heft 1](heft-01-leibniz-transistoren/vorschau/deckblatt_de.png)
 
-**Leseprobe (PDF, 9 Seiten):** [Deutsch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_DE.pdf) · [Englisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_EN.pdf) · [Ukrainisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_UA.pdf)
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_DE.pdf) · [Englisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_EN.pdf) · [Ukrainisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_UA.pdf)
 
 ## Heft 2: Die Maschine, die aus Fehlern lernt
 
@@ -18,7 +18,7 @@ Wie künstliche Intelligenz lernt, mit Stift und Papier nachgerechnet: ein Neuro
 
 ![Deckblatt Heft 2](heft-02-ki/vorschau/deckblatt_de.png)
 
-**Leseprobe (PDF, 11 Seiten):** [Deutsch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) · [Ukrainisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_UA.pdf)
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) · [Ukrainisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_UA.pdf)
 
 ## Bestellen
 
