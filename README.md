@@ -1,6 +1,6 @@
 # THE PATTERN MIND · APPLIED SCIENCE
 
-Lernhefte für Neugierige ab Jahrgangsstufe 9: verständlich erklärt und mit Quellen belegt.
+**Projekt Schule: Technikfragen einfach erklärt.** Lernhefte für Neugierige ab Jahrgangsstufe 9: verständlich erklärt und mit Quellen belegt.
 
 **Niemand steigt wegen einer Lücke aus:** Jedes Heft erklärt vorne alles, was man an Vorwissen braucht. So arbeiten wir: [Regeln für die Lernhefte](REGELN.md)
 
@@ -35,6 +35,16 @@ Vom Magneten bis zur Ladebuchse: Generator, Trafo, Kraftwerke, Atomkern, Speiche
 ![Deckblatt Heft 4](heft-04-energie/vorschau/deckblatt_de.png)
 
 **Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-04-energie/leseprobe/Energie_Leseprobe_DE_V1.pdf) · [Englisch](heft-04-energie/leseprobe/Energie_Leseprobe_EN_V1.pdf)
+
+## Das kommt als Nächstes
+
+Drei Hefte sind in Planung. Titel und Reihenfolge stehen noch nicht endgültig fest.
+
+| Heft | Thema | Darum geht es |
+| --- | --- | --- |
+| Heft 5 | Funk und Internet | Wie kommt ein Video ohne Kabel auf dein Handy? |
+| Sonderheft | Kryptographie | Wie verschickt man ein Geheimnis, wenn alle mitlesen? |
+| Heft 6 | Das Stromnetz von morgen | Wer hält das Netz im Takt, wenn Sonne und Wind den Strom liefern? |
 
 ## Bestellen
 
