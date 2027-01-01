@@ -20,10 +20,26 @@ Wie künstliche Intelligenz lernt, mit Stift und Papier nachgerechnet: ein Neuro
 
 **Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) · [Ukrainisch](heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_UA.pdf)
 
+## Heft 3: Strom: Wie er fließt und wer ihn bremst
+
+Von der Batterie bis zur Leuchtdiode: Stromkreis, Widerstand, Halbleiter und Sensoren, mit einem Kupfergeist namens Master Ohm. Für die Klassen 9 und 10, mit Übungsblatt.
+
+![Deckblatt Heft 3](heft-03-strom/vorschau/deckblatt_de.png)
+
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V1.pdf) · [Englisch](heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V1.pdf)
+
+## Heft 4: Strom: Woher er kommt und warum er nie Pause macht
+
+Vom Magneten bis zur Ladebuchse: Generator, Trafo, Kraftwerke, Atomkern, Speicher und Netz. Für die Klassen 9 und 10.
+
+![Deckblatt Heft 4](heft-04-energie/vorschau/deckblatt_de.png)
+
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-04-energie/leseprobe/Energie_Leseprobe_DE_V1.pdf) · [Englisch](heft-04-energie/leseprobe/Energie_Leseprobe_EN_V1.pdf)
+
 ## Bestellen
 
-Jedes Heft hat 24 Seiten (A4) und kostet als Einzelheft 7,90 €, als Lehrerlizenz für die eigenen Klassen 24,90 € und als Schullizenz 99 €. Das Lösungsheft mit 8 Seiten ist dabei. Es gibt beide Hefte auf Deutsch, Englisch und Ukrainisch. **Für ukrainische Schulen sind sie kostenfrei.**
+Jedes Heft hat 24 Seiten (A4) und kostet als Einzelheft 7,90 €, als Lehrerlizenz für die eigenen Klassen 24,90 € und als Schullizenz 99 €. Das Lösungsheft mit 8 Seiten ist dabei. Heft 1 und 2 gibt es auf Deutsch, Englisch und Ukrainisch, Heft 3 und 4 auf Deutsch und Englisch, Ukrainisch folgt. **Für ukrainische Schulen sind die ukrainischen Ausgaben kostenfrei.**
 
 Bestellung: [thepatternmind.de/lernhefte.html](https://thepatternmind.de/lernhefte.html) · Fragen: info@thepatternmind.de
 
-© 2026 Thomas Marcus Köhler · THE PATTERN MIND · [thepatternmind.de](https://thepatternmind.de/)
+© 2026–2027 Thomas Marcus Köhler · THE PATTERN MIND · [thepatternmind.de](https://thepatternmind.de/)
