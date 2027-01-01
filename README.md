@@ -6,11 +6,11 @@
 
 ## Heft 1: Leipzig, Leibniz und die Milliarden Transistoren
 
-Wie aus 0 und 1 Computer werden. In 18 Kapiteln von Leibniz über den Transistor, Logikgatter und Addierer bis zum KI-Chip, mit einer Knobel-Ecke auf jeder Lernseite und einem Wissenstest.
+Wie aus 0 und 1 Computer werden. In 18 Kapiteln von Leibniz über Bit und Byte, den Transistor, Logikgatter und Addierer bis zum KI-Chip, mit einer Knobel-Ecke auf jeder Lernseite und einem Wissenstest.
 
 ![Deckblatt Heft 1](heft-01-leibniz-transistoren/vorschau/deckblatt_de.png)
 
-**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_DE.pdf) · [Englisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_EN.pdf) · [Ukrainisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_UA.pdf)
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V17_Leseprobe_DE.pdf) · [Englisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V17_Leseprobe_EN.pdf) · [Ukrainisch](heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V17_Leseprobe_UA.pdf)
 
 ## Heft 2: Die Maschine, die aus Fehlern lernt
 
@@ -26,7 +26,7 @@ Von der Batterie bis zur Leuchtdiode: Stromkreis, Widerstand, Halbleiter und Sen
 
 ![Deckblatt Heft 3](heft-03-strom/vorschau/deckblatt_de.png)
 
-**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V1.pdf) · [Englisch](heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V1.pdf)
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V2.pdf) · [Englisch](heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V2.pdf)
 
 ## Heft 4: Strom: Woher er kommt und warum er nie Pause macht
 
@@ -34,7 +34,7 @@ Vom Magneten bis zur Ladebuchse: Generator, Trafo, Kraftwerke, Atomkern, Speiche
 
 ![Deckblatt Heft 4](heft-04-energie/vorschau/deckblatt_de.png)
 
-**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-04-energie/leseprobe/Energie_Leseprobe_DE_V1.pdf) · [Englisch](heft-04-energie/leseprobe/Energie_Leseprobe_EN_V1.pdf)
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](heft-04-energie/leseprobe/Energie_Leseprobe_DE_V2.pdf) · [Englisch](heft-04-energie/leseprobe/Energie_Leseprobe_EN_V2.pdf)
 
 ## Das kommt als Nächstes
 
