@@ -1,8 +1,30 @@
 # THE PATTERN MIND · APPLIED SCIENCE
 
-**Projekt Schule: Technikfragen einfach erklärt.** Lernhefte für Neugierige ab Jahrgangsstufe 9: verständlich erklärt und mit Quellen belegt.
+**Projekt Schule: Technikfragen einfach erklärt.** Lernhefte für Neugierige: die Zorgs für Klasse 3 und 4, Heft 1 bis 4 für die Klassen 9 und 10. Verständlich erklärt und mit Stift und Papier zu lösen.
 
 **Niemand steigt wegen einer Lücke aus:** Jedes Heft erklärt vorne alles, was man an Vorwissen braucht. So arbeiten wir: [Regeln für die Lernhefte](REGELN.md)
+
+# Klasse 3 und 4: Die Zorgs
+
+Kleine Quergeister, die in Computern und Handys wohnen. Spielen, schneiden, knobeln, ganz ohne Bildschirm.
+
+## Band 1: Warum landet Bytes Post bei Ping?
+
+Byte wartet auf Omas Keksrezept, doch der Brief landet bei Ping. Adas Sortiermaschine hat auf das falsche Merkmal geachtet. So erleben Kinder, wie eine Maschine aus Beispielen lernt und warum sie danebenliegt. Mit zehn Karten zum Ausschneiden.
+
+![Deckblatt Band 1](zorgs-band-1-bytes-post/vorschau/deckblatt_de.png)
+
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](zorgs-band-1-bytes-post/leseprobe/Zorgs_Band_1_Leseprobe_DE.pdf) · [Englisch](zorgs-band-1-bytes-post/leseprobe/Zorgs_Band_1_Leseprobe_EN.pdf) · [Ukrainisch](zorgs-band-1-bytes-post/leseprobe/Zorgs_Band_1_Leseprobe_UA.pdf)
+
+## Band 2: Warum bleibt Pings Lampe dunkel?
+
+Der letzte Brief des Tages soll noch raus, doch in der Zorgs-Post bleibt es dunkel. Wie Strom fließt, was ihn stoppt und wie man einer Maschine Befehle gibt. Mit 16 Karten und Spielplan. Im Begleitblatt steht, wie man eine kleine Experimentierbox selbst baut, nur zusammen mit Erwachsenen und in eigener Verantwortung.
+
+![Deckblatt Band 2](zorgs-band-2-pings-lampe/vorschau/deckblatt_de.png)
+
+**Leseprobe (PDF, 6 Seiten):** [Deutsch](zorgs-band-2-pings-lampe/leseprobe/Zorgs_Band_2_Leseprobe_DE.pdf) · [Englisch](zorgs-band-2-pings-lampe/leseprobe/Zorgs_Band_2_Leseprobe_EN.pdf)
+
+# Klasse 9 und 10: Heft 1 bis 4
 
 ## Heft 1: Leipzig, Leibniz und die Milliarden Transistoren
 
@@ -48,7 +70,7 @@ Drei Hefte sind in Planung. Titel und Reihenfolge stehen noch nicht endgültig f
 
 ## Bestellen
 
-Jedes Heft hat 24 Seiten (A4) und kostet als Einzelheft 7,90 €, als Lehrerlizenz für die eigenen Klassen 24,90 € und als Schullizenz 99 €. Das Lösungsheft mit 8 Seiten ist dabei. Heft 1 und 2 gibt es auf Deutsch, Englisch und Ukrainisch, Heft 3 und 4 auf Deutsch und Englisch, Ukrainisch folgt. **Für ukrainische Schulen sind die ukrainischen Ausgaben kostenfrei.**
+Jedes Heft kostet als Einzelheft 7,90 €, als Lehrerlizenz für die eigenen Klassen 24,90 € und als Schullizenz 99 €. Heft 1 bis 4 haben 24 Seiten (A4) und ein Lösungsheft mit 8 Seiten. Die Zorgs haben 16 Seiten und ein Begleitblatt mit allen Lösungen. Die Zorgs gibt es auf Deutsch und Englisch, Ukrainisch folgt. Heft 1 und 2 gibt es auf Deutsch, Englisch und Ukrainisch, Heft 3 und 4 auf Deutsch und Englisch, Ukrainisch folgt. **Für ukrainische Schulen sind die ukrainischen Ausgaben kostenfrei.**
 
 Bestellung: [thepatternmind.de/lernhefte.html](https://thepatternmind.de/lernhefte.html) · Fragen: info@thepatternmind.de
 
